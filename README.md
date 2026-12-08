@@ -1,16 +1,18 @@
-﻿<div align="center">
+<div align="center">
 
-<img src="assets/github-profile-banner.svg" alt="Datta Sable - Senior MIS &amp; Business Intelligence Analyst" width="100%" />
+<img src="assets/github-profile-banner.svg" alt="Datta Sable — professional portfolio banner" width="100%" />
 
 # Datta Sable
-### Senior MIS & Business Intelligence Analyst
-**Power BI | SQL | Advanced Excel | Microsoft Fabric | Reporting Automation**
+### Independent BI & Automation Consultant
+
+**Microsoft Fabric Community Blog Author · Open-Source Developer**
+**Microsoft Fabric · Power BI · SQL · Python · Excel · Data Engineering**
 
 <p align="center">
   <b>10+ Years in MIS Reporting, BFSI Analytics &amp; Enterprise Business Intelligence</b>
 </p>
 
-> *"Experienced MIS and Business Intelligence professional specializing in transforming complex business data into actionable insights through Power BI, SQL, Advanced Excel, data modeling, and reporting automation. Building scalable analytics solutions and modern data-driven applications."*
+> I build analytical systems that make data trustworthy, decisions clearer, and repetitive work unnecessary.
 
 <p align="center">
   <a href="https://dattasable.com"><img src="https://img.shields.io/badge/Portfolio-dattasable.com-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
@@ -28,91 +30,74 @@
   <img src="https://img.shields.io/badge/Automation-ETL%20%26%20Pipelines-2563EB?style=flat-square&logo=apacheairflow&logoColor=white" alt="Automation" />
 </p>
 
+<p><a href="#flagship-open-source-projects">Open Source</a> · <a href="#selected-engineering-case-studies">Case Studies</a> · <a href="#community-and-publications">Community</a> · <a href="#technical-toolkit">Expertise</a> · <a href="#work-with-me">Contact</a></p>
 </div>
 
 ---
 
-## 👨‍💼 Professional Overview
 
-With **over a decade of experience** across Management Information Systems (MIS), business intelligence, and enterprise data analytics, I specialize in architecting dependable reporting ecosystems that bridge raw operational records and C-suite decision-making.
+## From business questions to engineered solutions
 
-- **Enterprise Analytics & Modeling:** Designing clean Kimball star schemas, high-cardinality data models, and performant DAX measure libraries that eliminate reporting discrepancies.
-- **BFSI & Operational Collections Exposure:** Extensive background in tracking portfolio risk, bucket movement, delinquency roll rates, recovery pacing, and operational team performance metrics.
-- **Reporting Automation:** Modernizing legacy manual reporting workflows into automated SQL transformations and Power Query pipelines, streamlining reporting cycles and eliminating repetitive manual aggregation.
-- **Technical Rigor & Governance:** Adhering strictly to truth in data—implementing multi-currency guardrails, disclosing synthetic data limits, and validating reconciliation reports before publishing executive dashboards.
+I am an independent BI and automation consultant based in Mumbai, India, with over a decade of experience in MIS, business intelligence and BFSI analytics. My work spans the entire analytical journey: understanding operational problems, engineering reliable datasets, designing semantic models, and delivering tools people can actually use.
 
-> **Core Philosophy:** *"Transforming Complex Data into Clear Business Decisions."*
+My approach combines business context with software engineering. A dashboard is only as useful as the data behind it; a pipeline is only as reliable as the checks that validate it.
 
----
+| Business intelligence | Data engineering | Open-source software |
+| :--- | :--- | :--- |
+| Executive reporting, DAX, semantic models | SQL, ETL, Fabric architecture, data quality | Browser-local tools, automation, developer resources |
 
-## 🎯 Core Expertise
+## Flagship open-source projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📊 Business Intelligence</h3>
-      <ul>
-        <li>Interactive executive dashboards in <b>Power BI</b></li>
-        <li>Complex <b>DAX</b> formulas (Time Intelligence, currency context gating)</li>
-        <li>Semantic modeling, star schemas, surrogate key design</li>
-        <li>Automated dataset refreshes &amp; Power BI service deployment</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚡ Advanced Excel Automation</h3>
-      <ul>
-        <li>Automated multi-source ETL via <b>Power Query</b></li>
-        <li>Advanced dynamic arrays (XLOOKUP, INDEX/MATCH, LET)</li>
-        <li>Interactive PivotTables, Power Pivot data models</li>
-        <li>Macro and formula-based operational report automation</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🗄️ SQL &amp; Data Management</h3>
-      <ul>
-        <li>Microsoft <b>SQL Server (2022)</b>, SSMS, T-SQL development</li>
-        <li>Complex multi-table joins, subqueries, and window functions</li>
-        <li>Idempotent DDL/DML transformation scripts &amp; views</li>
-        <li>Query optimization, execution plans &amp; columnar indexing</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>☁️ Microsoft Fabric</h3>
-      <ul>
-        <li><b>OneLake</b> centralized SaaS architecture</li>
-        <li>Lakehouse architecture (Delta Lake tables, Parquet storage)</li>
-        <li>Direct Lake semantic model concepts for zero-copy BI</li>
-        <li>Preparation for Microsoft Fabric Analytics Engineer workflows</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏦 BFSI &amp; Operational Analytics</h3>
-      <ul>
-        <li>Loan portfolio monitoring &amp; collections bucket movement</li>
-        <li>Delinquency tracking, recovery pacing &amp; agent productivity</li>
-        <li>Financial waterfall modeling (Revenue, Cost, Profit Margins)</li>
-        <li>Fulfillment monitoring, cancellation tracking, status exceptions</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛠️ Analytics Engineering</h3>
-      <ul>
-        <li>Multi-stage staging-to-reporting physical data pipelines</li>
-        <li>Data quality scorecards, anomaly profiling, defect disclosure</li>
-        <li>Surrogate key generation resolving entity mapping collisions</li>
-        <li>Automated testing suites verifying relational integrity</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+### 01 · Fabric Master — Microsoft Fabric engineering workbench
+
+**Capacity planning · Architecture · FinOps**
+
+An independent open-source toolkit designed to help engineers evaluate Microsoft Fabric architecture and capacity decisions before committing resources.
+
+| Engineering challenge | What Fabric Master provides |
+| :--- | :--- |
+| Capacity selection | F-SKU sizing and workload assessment |
+| Cost planning | Pay-as-you-go and reserved capacity comparisons |
+| Compute planning | Spark CU estimation and Power BI capacity tools |
+| Architecture decisions | OneLake, Direct Lake and workload planning resources |
+| Operational readiness | Metadata analysis and governance-oriented tools |
+
+<a href="https://fabric.dattasable.com/"><img src="https://img.shields.io/badge/Live_Platform-Fabric_Master-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Fabric Master Live Platform"/></a>
+<a href="https://github.com/sabledattatray/fabric-master"><img src="https://img.shields.io/badge/Open_Source-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Fabric Master GitHub Repository"/></a>
+
+> Independent community project; not an official Microsoft product. Estimates should be validated against actual workloads and current Microsoft pricing.
+
+### 02 · DataVerity — Trust your data. Trust your decisions.
+
+**Privacy-first data quality and reliability workbench**
+
+DataVerity is an open-source, browser-local platform designed to make data profiling and validation accessible without uploading raw datasets to a server.
+
+| Capability | Purpose |
+| :--- | :--- |
+| Data profiling | Inspect distributions, completeness and anomalies |
+| Rules and quality scoring | Evaluate explicit business and technical constraints |
+| Reconciliation | Compare values and validate cross-column relationships |
+| Schema contracts | Define expected types, nullability and allowed values |
+| Industry rule packs | Reuse domain-oriented validation rules |
+| Reports and exports | Document findings and share quality evidence |
+
+Supports CSV, TSV, Excel, JSON, NDJSON and Parquet within documented format and browser resource limits. The workbench supports exact scans and reproducible sampling, with optional local project persistence.
+
+**[Explore DataVerity](https://dataverity.dattasable.com) · [Source code](https://github.com/sabledattatray/dataverity) · [Explore issues](https://github.com/sabledattatray/dataverity/issues)**
+
+> Alpha-stage software. Contributions, reproducible bug reports and feedback are welcome. Review documented limitations before relying on results in production.
+
+### 03 · NexusBI — Excel dashboard generator
+
+A browser-based spreadsheet analytics tool that turns Excel and CSV data into interactive dashboards, with local parsing, automatic type detection, KPI generation, charts and report exports.
+
+<a href="https://github.com/sabledattatray/nexusbi-excel-dashboard-generator"><img src="https://img.shields.io/badge/Repository-GitHub-1769E0?style=flat-square&logo=github" alt="Repo"/></a>
+<a href="https://excel.dattasable.com/"><img src="https://img.shields.io/badge/Live%20App-excel.dattasable.com-success?style=flat-square&logo=microsoft-excel" alt="Live App"/></a>
 
 ---
 
-## 📊 Featured Business Intelligence Projects
+## Selected engineering case studies
 
 <p align="center">
   <a href="https://github.com/sabledattatray/enterprise-global-business-analytics-3m">
@@ -126,84 +111,94 @@ With **over a decade of experience** across Management Information Systems (MIS)
   <sub><i>Left: 3M-Record Data Pipeline Architecture &amp; Analytics • Right: Executive Power BI Analytics Suite (Page 01)</i></sub>
 </p>
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 <a href="https://github.com/sabledattatray/enterprise-global-business-analytics-3m">Enterprise Global Business Analytics — 3M Records</a></h3>
-      <b>Large-Scale SQL Server &amp; Power BI Data Engineering Pipeline</b>
-      <br/><br/>
-      An enterprise-grade, audit-first portfolio processing <b>3,000,000 synthetic transactions (1.21 GB raw data)</b> through SQL Server 2022 into a Kimball Star Schema and Power BI Desktop.
-      <br/><br/>
-      <b>Verified Capabilities:</b>
-      <ul>
-        <li><b>3,000,000 rows</b> profiled, typed, and normalized in SQL Server 2022</li>
-        <li><b>P0 Multi-Currency Governance:</b> Enforces strict DAX guardrails isolating all 42 transaction currencies via <code>HASONEVALUE()</code> context filters, preventing arithmetic distortion</li>
-        <li><b>6.1 : 1 VertiPaq Columnar Compression:</b> Optimized 1.30 GB uncompressed CSV raw source into a 214 MB performant tabular model</li>
-        <li><b><a href="https://github.com/sabledattatray/enterprise-global-business-analytics-3m/blob/main/tests/sql/run_benchmarks.ps1">414 ms Aggregation Benchmark:</a></b> SQL Server 2022 columnstore query benchmark on 3M records (reproducible via benchmark runner)</li>
-      </ul>
-      <br/>
-      <a href="https://github.com/sabledattatray/enterprise-global-business-analytics-3m"><img src="https://img.shields.io/badge/Repository-GitHub-1769E0?style=flat-square&logo=github" alt="Repo"/></a>
-      <a href="https://drive.google.com/file/d/1qT-9U-xVM0GlPSyNEoaroIBIA8X05CmK/view?usp=sharing"><img src="https://img.shields.io/badge/Dataset-1.21GB%20CSV-green?style=flat-square&logo=googledrive" alt="Dataset"/></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📈 <a href="https://github.com/sabledattatray/enterprise-power-bi-dashboard">Enterprise Power BI Analytics Dashboard</a></h3>
-      <b>Nine-Page Executive &amp; Operational Analytics Solution</b>
-      <br/><br/>
-      A comprehensive multi-page Power BI dashboard suite designed for operational transparency, product Pareto analysis, channel distribution, and financial health monitoring.
-      <br/><br/>
-      <b>Verified Capabilities:</b>
-      <ul>
-        <li><b>Nine structured report pages:</b> Executive Overview, Sales Performance, Product Analysis, Transaction &amp; Channel Insights, Region Analysis, Order Details (Drill-Through), Profitability Analysis (Currency-Gated), Order Exceptions &amp; Cancellations, and Strategic Trend Analysis &amp; Forecast Roadmap</li>
-        <li>Corporate light design system with glowing digital globe canvas</li>
-        <li>Single-direction <code>1:*</code> relationships eliminating ambiguous filter paths</li>
-        <li>Drill-through transaction reconciliation across 19 fact dimensions</li>
-      </ul>
-      <br/>
-      <a href="https://github.com/sabledattatray/enterprise-power-bi-dashboard"><img src="https://img.shields.io/badge/Repository-GitHub-1769E0?style=flat-square&logo=github" alt="Repo"/></a>
-      <a href="https://dattasable.com"><img src="https://img.shields.io/badge/Showcase-Live-blue?style=flat-square&logo=powerbi" alt="Showcase"/></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/sabledattatray/nexusbi-excel-dashboard-generator">NexusBI — Excel Dashboard Generator</a></h3>
-      <b>Automated Browser-Based Spreadsheet Analytics Platform</b>
-      <br/><br/>
-      A modern analytics tool designed to transform raw Excel workbooks and CSV files into polished, interactive business intelligence dashboards in seconds.
-      <br/><br/>
-      <b>Verified Capabilities:</b>
-      <ul>
-        <li><b>Privacy-First Processing:</b> In-browser client-side parsing ensures confidential client data never leaves the local machine</li>
-        <li>Automatic column data-type detection, date parsing, and KPI synthesis</li>
-        <li>Dynamic visualization generation (Bar, Line, Donut, and Metric Cards)</li>
-        <li>Instant report and image export for operational stakeholders</li>
-      </ul>
-      <br/>
-      <a href="https://github.com/sabledattatray/nexusbi-excel-dashboard-generator"><img src="https://img.shields.io/badge/Repository-GitHub-1769E0?style=flat-square&logo=github" alt="Repo"/></a>
-      <a href="https://excel.dattasable.com/"><img src="https://img.shields.io/badge/Live%20App-excel.dattasable.com-success?style=flat-square&logo=microsoft-excel" alt="Live App"/></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>☁️ <a href="https://fabric.dattasable.com/">Fabric Master — Microsoft Fabric Engineering</a></h3>
-      <b>Capacity Planning, Architecture &amp; FinOps Platform</b>
-      <br/><br/>
-      An open-source engineering platform for Microsoft Fabric capacity sizing, cost optimization, architecture planning, and AI-assisted technical guidance.
-      <br/><br/>
-      <b>Key Capabilities:</b>
-      <ul>
-        <li><b>Capacity Sizing:</b> Estimate Fabric F-SKU requirements across workloads and compute capacities</li>
-        <li><b>FinOps &amp; Cost Estimation:</b> Compare Pay-As-You-Go pricing, reserved capacity, and projected costs</li>
-        <li><b>Architecture &amp; Performance:</b> Explore OneLake, Direct Lake, Spark sizing, and Power BI capacity planning</li>
-        <li><b>AI-Assisted Engineering:</b> Guidance for capacity selection, performance optimization, and migration</li>
-      </ul>
-      <br/>
-      <a href="https://fabric.dattasable.com/"><img src="https://img.shields.io/badge/Live_Platform-Fabric_Master-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Fabric Master Live Platform"/></a>
-      <a href="https://github.com/sabledattatray/fabric-master"><img src="https://img.shields.io/badge/Open_Source-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Fabric Master GitHub Repository"/></a>
-    </td>
-  </tr>
-</table>
+### Enterprise Global Business Analytics — 3M records
+
+**The challenge:** Build an auditable analytical model from a large synthetic transaction dataset without misleading cross-currency totals.
+
+| Project evidence | Result reported in the project |
+| :--- | :--- |
+| Transactions processed | 3,000,000 synthetic records |
+| Raw dataset | 1.21 GB CSV dataset |
+| Model compression | 6.1:1 (1.30 GB uncompressed source to 214 MB model) |
+| Currency governance | 42 currencies, guarded with `HASONEVALUE()` |
+| SQL aggregation benchmark | [414 ms on the documented test workload](https://github.com/sabledattatray/enterprise-global-business-analytics-3m/blob/main/tests/sql/run_benchmarks.ps1) |
+
+SQL Server 2022, columnstore indexing, Kimball dimensional modeling and Power BI form the core of this project. Benchmark results are environment-specific, not a universal performance guarantee.
+
+<a href="https://github.com/sabledattatray/enterprise-global-business-analytics-3m"><img src="https://img.shields.io/badge/Repository-GitHub-1769E0?style=flat-square&logo=github" alt="Repo"/></a>
+<a href="https://drive.google.com/file/d/1qT-9U-xVM0GlPSyNEoaroIBIA8X05CmK/view?usp=sharing"><img src="https://img.shields.io/badge/Dataset-1.21GB%20CSV-green?style=flat-square&logo=googledrive" alt="Dataset"/></a>
+
+### Enterprise Power BI Analytics Dashboard
+
+A nine-page executive and operational reporting suite covering sales, products, channels, regions, order details, profitability, exceptions and strategic trends. The model uses single-direction `1:*` relationships and drill-through reconciliation across 19 fact dimensions, with currency-aware financial measures.
+
+<a href="https://github.com/sabledattatray/enterprise-power-bi-dashboard"><img src="https://img.shields.io/badge/Repository-GitHub-1769E0?style=flat-square&logo=github" alt="Repo"/></a>
+<a href="https://dattasable.com"><img src="https://img.shields.io/badge/Showcase-Live-blue?style=flat-square&logo=powerbi" alt="Showcase"/></a>
+
+### Bank fraud analytics — 10M transaction simulation
+
+A large-scale synthetic transaction analytics project exploring fraud detection, behavioral patterns, risk monitoring and financial impact using SQL, Python and Power BI. The project demonstrates analytical engineering rather than a claim of production banking deployment.
+
+[Explore the repository](https://github.com/sabledattatray?tab=repositories&q=Bank-Fraud-Detection)
 
 ---
 
-## 🚀 Products & Applications
+## Community and publications
+
+### Open-source contributions
+
+| Upstream project | Contribution | Status |
+| :--- | :--- | :--- |
+| [Microsoft Fabric Samples](https://github.com/microsoft/fabric-samples) | [PR #266 — Improve community samples catalogue and navigation](https://github.com/microsoft/fabric-samples/pull/266) | Submitted; CLA check passed; awaiting maintainer review as of 8 December 2026 |
+
+The proposed documentation update expands the catalogue from two to five entries, surfaces existing sample and dataset resources, and improves navigation and contribution guidance without changing sample code or datasets.
+
+### Microsoft Fabric Community blog publications
+
+- **Microsoft Fabric Warehouse Performance: The Hidden Cost of Fast Queries** — query execution, caching, capacity consumption and performance trade-offs.
+- **Building a Data Quality Framework in Microsoft Fabric: Beyond Pipeline Success** — practical validation and reliability beyond successful orchestration.
+
+[Microsoft Fabric Community blogs](https://community.fabric.microsoft.com/t5/Blogs/ct-p/Blogs) · [My technical blog](https://dattasable.com/blog)
+
+### Learning resources
+
+- [DP-600 Study Companion Notebook](https://github.com/sabledattatray/dp600-study-companion-notebook) — study notes and exercises for Fabric Analytics Engineer topics.
+- [Microsoft Fabric technical resources](https://fabric.dattasable.com/) — architecture, capacity and engineering guidance.
+- [Technical insights and articles](https://dattasable.com) — Power BI, DAX, SQL, automation and data engineering.
+
+These resources are independently authored; they do not imply Microsoft employment, certification or endorsement.
+
+---
+
+## Technical toolkit
+
+| Domain | Core Technologies &amp; Tools |
+|---|---|
+| **Business Intelligence** | Microsoft Power BI, DAX, Power Query (M), Data Modeling, Report Server |
+| **Spreadsheet Analytics** | Microsoft Excel, Power Pivot, Dynamic Formulas (XLOOKUP, LET), PivotTables, VBA |
+| **Databases &amp; Warehousing** | Microsoft SQL Server (2022), SSMS, T-SQL, Stored Procedures, Views, PostgreSQL |
+| **Data Engineering** | Star Schemas (Kimball), Surrogate Key Architecture, ETL Pipelines, Data Quality Audits, Profiling, Validation, Reconciliation, Schema Contracts |
+| **Microsoft Fabric** | OneLake, Lakehouse, Warehouse, Delta Tables, Direct Lake, capacity planning, Spark sizing, FinOps |
+| **Programming &amp; Scripting**| SQL (Advanced), Python (pandas, openpyxl), PowerShell (Automation) |
+| **Web &amp; Application Stack** | Next.js, React, TypeScript, Node.js, TailwindCSS |
+| **Analytics Methodologies** | Executive KPI Frameworks, Time Intelligence, Financial Reconciliation, Pareto Analysis |
+| **Business Domains** | Banking &amp; Financial Services (BFSI), Collections Analytics, Risk Monitoring, Retail MIS |
+
+---
+
+## Professional experience and engineering principles
+
+My background in BFSI collections and operational reporting informs how I approach engineering: metrics must reconcile, definitions must be consistent, and exceptions must be visible.
+
+- **Business context:** Portfolio risk, delinquency, roll rates, recovery pacing, agent productivity and operational KPIs.
+- **Model integrity:** Dimensional modeling, surrogate keys, explicit currency context and relational integrity checks.
+- **Automation:** SQL transformations, Power Query, Python and repeatable reporting workflows.
+- **Evidence over assumptions:** Synthetic data disclosure, reproducible benchmarks, documented limitations and validation before publication.
+- **Collaboration:** Translate requirements across operations, finance and technology teams into dependable reporting solutions.
+
+---
+
+## Products and applications
 
 Complementing my core business intelligence portfolio, I build practical software applications and digital solutions:
 
@@ -221,7 +216,7 @@ Complementing my core business intelligence portfolio, I build practical softwar
       <h3>📞 <a href="https://nexdial.io">Nexdial</a></h3>
       <b>Unified Communication &amp; Customer CRM Application</b>
       <br/><br/>
-      A lightweight, unified customer communications and CRM system designed to streamline contact management and client interaction history for growing teams.
+      A contact center and CRM platform designed to unify customer communications, operational workflows and client interaction history.
       <br/><br/>
       <a href="https://nexdial.io"><img src="https://img.shields.io/badge/Product-nexdial.io-06B6D4?style=flat-square" alt="Nexdial"/></a>
     </td>
@@ -248,45 +243,7 @@ Complementing my core business intelligence portfolio, I build practical softwar
 
 ---
 
-## 🛠️ Technical Skills
-
-| Domain | Core Technologies &amp; Tools |
-|---|---|
-| **Business Intelligence** | Microsoft Power BI, DAX, Power Query (M), Data Modeling, Report Server |
-| **Spreadsheet Analytics** | Microsoft Excel, Power Pivot, Dynamic Formulas (XLOOKUP, LET), PivotTables, VBA |
-| **Databases &amp; Warehousing** | Microsoft SQL Server (2022), SSMS, T-SQL, Stored Procedures, Views, PostgreSQL |
-| **Data Engineering** | Star Schemas (Kimball), Surrogate Key Architecture, ETL Pipelines, Data Quality Audits |
-| **Microsoft Fabric** | OneLake Architecture, Lakehouse, Delta Tables, Direct Lake Concept Exploration |
-| **Programming &amp; Scripting**| SQL (Advanced), Python (pandas, openpyxl), PowerShell (Automation) |
-| **Web &amp; Application Stack** | Next.js, React, TypeScript, Node.js, TailwindCSS |
-| **Analytics Methodologies** | Executive KPI Frameworks, Time Intelligence, Financial Reconciliation, Pareto Analysis |
-| **Business Domains** | Banking &amp; Financial Services (BFSI), Collections Analytics, Risk Monitoring, Retail MIS |
-
----
-
-## 💼 Professional Background
-
-- **10+ Years of Hands-on Experience:** Leading MIS reporting, operational business intelligence, and database analysis across complex business environments.
-- **BFSI Collections &amp; Risk Analytics:** Managing loan portfolio health tracking, vintage analysis, roll-rate matrix generation, and field agent performance scorecards.
-- **Executive Decision Enablement:** Designing C-suite dashboards that summarize multimillion-row datasets into actionable variances, fulfillment rates, and unit volumes.
-- **Data Governance &amp; Integrity:** Establishing verification standards that detect and disclose source data defects, preventing misleading cross-currency or collided entity figures.
-- **Cross-Functional Coordination:** Collaborating with operations, finance, IT, and external stakeholders to translate ambiguous business requirements into automated, single-source-of-truth reporting.
-
----
-
-## 📚 Microsoft Fabric & Technical Resources
-
-As part of my commitment to continuous technical growth and sharing knowledge with the community:
-
-- 📓 **[DP-600 Study Companion Notebook](https://github.com/sabledattatray/dp600-study-companion-notebook):** A structured public GitHub repository documenting concepts, exercises, and study notes for the Microsoft Fabric Analytics Engineer curriculum (Exam DP-600).
-- 📰 **[Microsoft Fabric Technical Articles](https://fabric.dattasable.com/):** Deep-dive articles exploring OneLake architecture, Lakehouse vs. Warehouse patterns, and Direct Lake advantages.
-- ✍️ **[Technical Insights & Blog](https://dattasable.com):** Regular articles on Power BI best practices, DAX performance optimization, SQL transformations, and reporting automation.
-
-> *Note: Study notebooks and articles represent active learning and technical resources created to support the analytics community.*
-
----
-
-## 📈 GitHub Activity
+## GitHub activity
 
 <table width="100%">
   <tr>
@@ -299,23 +256,35 @@ As part of my commitment to continuous technical growth and sharing knowledge wi
   </tr>
 </table>
 
+[View my GitHub contribution history](https://github.com/sabledattatray?tab=overview) · [Browse repositories](https://github.com/sabledattatray?tab=repositories)
+
 > *Language statistics reflect repository source code distribution across public repositories and complement primary expertise in Power BI, SQL, and Advanced Excel.*
 
 ---
 
-## 🤝 Work With Me
+## Work with me
 
-I am open to discuss **Senior MIS, Business Intelligence Analyst, Power BI Developer, and Analytics Consulting opportunities** (Remote, International, and Hybrid):
+I am open to independent consulting, remote and international projects, relevant BI and data engineering roles, and open-source collaboration.
 
-- **Power BI Solutions:** End-to-end dashboard development, DAX optimization, data modeling, and executive report design.
-- **Excel &amp; MIS Automation:** Transforming complex, manual spreadsheet processes into reliable, validated automation workflows and resilient data pipelines.
-- **Enterprise Reporting Frameworks:** Structuring single-source-of-truth KPIs, collections analytics, and operational metrics.
-- **Data Engineering &amp; Preparation:** Cleaning, remodeling, and auditing large datasets for reliable business consumption.
+| Need | How I can help |
+| :--- | :--- |
+| Microsoft Fabric planning | Architecture, capacity assessment and FinOps advisory |
+| Power BI solutions | Semantic modeling, DAX optimization and executive dashboards |
+| Excel and MIS automation | Replace repetitive manual workflows with validated pipelines |
+| Data quality and engineering | Profiling, reconciliation, schema design and reporting integrity |
+| Analytics applications | Browser-based tools, custom portals and full-stack delivery |
 
-### Let's Connect:
-- 🌐 **Portfolio &amp; Case Studies:** [https://dattasable.com](https://dattasable.com/)
-- 💼 **LinkedIn Profile:** [linkedin.com/in/dattasable](https://www.linkedin.com/in/dattasable/)
-- 📧 **Direct Professional Email:** [ds@dattasable.com](mailto:ds@dattasable.com)
+### Build with me
+
+Interested in contributing to Fabric Master or DataVerity? Start by exploring the repositories, reviewing their contribution guidance and discussing a focused improvement. Documentation, tests, reproducible examples and thoughtful technical feedback are valuable contributions.
+
+<div align="center">
+
+**Have a data challenge worth solving? Let's connect.**
+
+[Portfolio and case studies](https://dattasable.com/) · [LinkedIn](https://www.linkedin.com/in/dattasable/) · [Email](mailto:ds@dattasable.com)
+
+</div>
 
 ---
 
