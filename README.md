@@ -245,20 +245,24 @@ Complementing my core business intelligence portfolio, I build practical softwar
 
 ## GitHub activity
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api?username=sabledattatray&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="Datta Sable GitHub Stats" width="100%" />
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sabledattatray&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Top Languages" width="100%" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/sabledattatray?tab=overview">
+    <img src="https://streak-stats.demolab.com?user=sabledattatray&amp;theme=tokyonight&amp;hide_border=true" alt="Datta Sable GitHub contribution streak" width="70%" />
+  </a>
+</p>
 
-[View my GitHub contribution history](https://github.com/sabledattatray?tab=overview) · [Browse repositories](https://github.com/sabledattatray?tab=repositories)
+<p align="center">
+  <a href="https://github.com/sabledattatray?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore repositories" /></a>
+  <a href="https://github.com/sabledattatray?tab=overview"><img src="https://img.shields.io/badge/View-Contributions-0078D4?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View contributions" /></a>
+</p>
 
-> *Language statistics reflect repository source code distribution across public repositories and complement primary expertise in Power BI, SQL, and Advanced Excel.*
+| Explore my engineering activity | Direct access |
+| :--- | :--- |
+| Contribution calendar and recent activity | [GitHub profile overview](https://github.com/sabledattatray?tab=overview) |
+| Open-source projects and source code | [Public repositories](https://github.com/sabledattatray?tab=repositories) |
+| Microsoft Fabric community contribution | [Pull request #266 — live status](https://github.com/microsoft/fabric-samples/pull/266) |
+
+> Explore the work behind the activity: documented projects, reproducible examples, technical contributions and ongoing development.
 
 ---
 
